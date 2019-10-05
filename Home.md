@@ -1,0 +1,39 @@
+Iam offers following features
+
+1. Centralized control of your aws account.
+2. Shared Access to your AWS account.
+3. Granular permissions.
+4. Identify Federation (including active directories, facebook, linkedin etc).
+5. Multifactor Authentication (username, password and special code) to login.
+6. provide temp access for user/devices and service where necessary.
+7. Allows you to setup your own password rotation policy.
+8. integrates with many different AWS services.
+9. Supports PCI/DSS compliance. (if you get credit card they need to support this).
+
+Key Terminology for IAM
+
+1. Users - End users such as people, employees of an organization etc.
+2. Groups - A collection of user. each user in the group will inherit the permissions of the group.
+3. Policies - policies are made up of documents, called policy documents. These documents are in a format
+called JSON and they give permissions as to what a user/group/role is able to do.
+4. Roles - you create roles and then assign them to AWS/resources. (allow one aws service can use another one).
+
+In iam i have created 
+
+User  : vidguru and provided "AdministrationAccess", downloaded the credentials in aws_solutionarchitect\AWS_Console
+and mail sent to vidguru1008@gmail.com and vidguru@rediffmail.com.
+
+
+What you have learnt so far?
+
+1. IAM is universal. it doesnot apply to regions at this time.
+2. The "root account" is simply the account created when first setup your AWS account. It has complete Admin access.
+3. New Users have NO permissions when first created.
+4. new users are asigned access key id and secret access keys when first created.
+5. These are not the same as a password. You cannot use the access key id and secret access keys to login into console.
+You can use this to access via the APIs and Command line, however.
+6. You only get to view these once. If you lose them, you have to regenerate them. so save them in a secure location.
+7. Always setup multifactor authentication on your root account. (google authenticator needed).
+8. you can create and customise your own password rotation policies.
+
+
