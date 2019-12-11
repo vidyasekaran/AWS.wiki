@@ -26,8 +26,7 @@ access to perform.
 8. Cache volume gateway you can retain frequently accessed object locally take incremental backups called snapshots in aws s3 this data is encrypted by server side encryption logic however you cannot access this data via s3 console  or s3 api.
 9. Stored volumes helps to store entire on premise data which is primary and store periodic backups s3 used during disaster recovery.
 10. U have a file in s3 which others need to access, generate presigned url with expiry date and share it in mail.
-
-
+11. S3 provides eventual consistency for puts and delete.
 Start from question 7.
 
 
