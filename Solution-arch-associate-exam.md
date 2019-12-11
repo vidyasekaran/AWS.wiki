@@ -24,9 +24,11 @@ access to perform.
 6. Amazon Efs provides read after write consistency.
 7. S3 to be accessed by api but admin to access via console we can use aws file gateway.
 8. Cache volume gateway you can retain frequently accessed object locally take incremental backups called snapshots in aws s3 this data is encrypted by server side encryption logic however you cannot access this data via s3 console  or s3 api.
+9. Stored volumes helps to store entire on premise data which is primary and store periodic backups s3 used during disaster recovery.
+10. U have a file in s3 which others need to access, generate presigned url with expiry date and share it in mail.
 
 
-
+Start from question 7.
 
 
 
