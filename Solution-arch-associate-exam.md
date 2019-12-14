@@ -27,7 +27,10 @@ access to perform.
 9. Stored volumes helps to store entire on premise data which is primary and store periodic backups s3 used during disaster recovery.
 10. U have a file in s3 which others need to access, generate presigned url with expiry date and share it in mail.
 11. S3 provides eventual consistency for puts and delete.
-Start from question 7.
 
+Which are the statements are true about s3
+Read after write for puts of new object and eventual consistency before object is put and delete for read and write.
+
+Start from question 13
 
 
