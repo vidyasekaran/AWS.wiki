@@ -45,7 +45,7 @@ Aws offers eventual consistency to puts and delete in all region, since put IA a
 
 Total volume and number of objects you store in s3 are unlimited, however Individual Amazon s3 objects You can store from 0 to 5 tb. Largest object using put can be from 0 to 5 gb, for objects size greater than 100 mb customer should consider using multipart upload capability.
 
-For once in a while access you use standard-1a 
+For once in a while access you use standard-1a start from 20.
 
 
 
