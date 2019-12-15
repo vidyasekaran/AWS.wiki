@@ -33,4 +33,21 @@ Read after write for puts of new object and eventual consistency before object i
 
 Start from question 13
 
+2 types of meta data available - system meta data and user defined meta data.
+Object creation date is aws controlled and storage class, server having server side encryption enabled are user defined metadata (amz-meta-object..)
+
+Bucket user defined deny policy is not allowing log delivery group to write in the bucket.
+By enabling logging on the bucket enables logging on the source bucket and adds grant in the target buckets acl, granting write permission to log delivery group.
+
+When you authenticate user to upload document in s3 you should add configuration in s3 bucket cors to allow put request from web application url.
+
+Aws offers eventual consistency to puts and delete in all region, since put IA automic you wont get intermediate partial or corrupt data.
+
+Total volume and number of objects you store in s3 are unlimited, however Individual Amazon s3 objects You can store from 0 to 5 tb. Largest object using put can be from 0 to 5 gb, for objects size greater than 100 mb customer should consider using multipart upload capability.
+
+For once in a while access you use standard-1a 
+
+
+
+
 
