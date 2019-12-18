@@ -51,6 +51,15 @@ Versioning enabled on s3 bucket remember the new version getting added on nth da
 
 Calculate the byte hours I.e  bytes * n days * 24 hours.
 
+To restore s3 version you need to delete the delete marker on the object.
+
+Deleting a s3 bucket thru api does not delete the object instead it sets the delete marker on it.So you will be charged for the same.
+
+To permanently delete an object we need to delete the objects version Id.
+
+For cross region replication requires versioning to be enabled both on source and destination buckets.
+
+
 
 
 
