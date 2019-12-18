@@ -47,6 +47,12 @@ Total volume and number of objects you store in s3 are unlimited, however Indivi
 
 For once in a while access you use standard-1a start from 20.
 
+Versioning enabled on s3 bucket remember the new version getting added on nth day prior which a older version was in place so we need to calculate charges for those older version for the gb occupied.
+
+Calculate the byte hours I.e  bytes * n days * 24 hours.
+
+
+
 
 
 
