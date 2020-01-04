@@ -37,3 +37,5 @@ You can use this to access via the APIs and Command line, however.
 8. you can create and customise your own password rotation policies.
 
 
+Deploy war in aws thru beanstalk
+https://youtu.be/ul1tJErDEkE
