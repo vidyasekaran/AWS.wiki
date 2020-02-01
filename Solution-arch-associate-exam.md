@@ -51,6 +51,18 @@ Chapter 5 Designing High Availability Architectures
 
 Domain 2: Define Performant Architectures 24% need to start this.
 
+Completed below
+
+Chapter 6 Choosing Performant Storage
+
+Need to read
+
+Chapter 7 Choosing Performant Databases
+Chapter 8 Improving Performance with Caching
+Chapter 9 Designing for Elasticity
+
+
+
 ——————————————————————————-
 
 Domain 1: Design Resilient Architectures 34% completed in book.
