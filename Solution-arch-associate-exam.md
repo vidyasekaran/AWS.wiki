@@ -1,3 +1,28 @@
+Study plan
+
+1. Completed whiz labs training session.
+2. Completed few whizlabs practise tests.
+3. Aws sol arch book Anthony sequrra book completed Domain 3 chapters 
+
+Part III: Domain 3: Specify Secure Applications and Architectures which includes below chapters
+Chapter 10 Securing Application Tiers
+Chapter 11 Securing Data
+Chapter 12 Networking Infrastructure for a Single VPC Application
+
+
+
+
+
+
+Domain 1: Design Resilient Architectures 34% 
+Domain 2: Define Performant Architectures 24% 
+Domain 3: Specify Secure Applications and Architectures 26% 
+Domain 4: Design Cost-Optimized Architectures 10% 
+Domain 5: Define Operationally Excellent Architectures 6% 
+TOTAL 100%
+
+
+
 S3
 
 1. By Default encryption is not enabled.
