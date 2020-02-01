@@ -39,6 +39,17 @@ Chapter 4 Designing a Multitier Infrastructure
              Multitier Architectures
              The Classic Three­Tier Architecture
 
+Chapter 5 Designing High Availability Architectures
+
+2. High Availability Compute
+3. High Availability Application Services
+4. High Availability Database Services
+5. High Availability Networking Services
+6. High Availability Storage Services
+7. High Availability Security Services
+8. High Availability Monitoring Services
+
+
 ——————————————————————————-
 
 Domain 1: Design Resilient Architectures 34% 
