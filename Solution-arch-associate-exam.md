@@ -9,6 +9,25 @@ Chapter 10 Securing Application Tiers
 Chapter 11 Securing Data
 Chapter 12 Networking Infrastructure for a Single VPC Application
 
+4. From same book completed, In design resilient arch completed chapter 1,2,3
+
+Part I: Domain 1: Design Resilient Architectures
+
+ Chapter 1 The Fundamentals of AWS
+             Advantages of Cloud Technologies
+             An Overview of Key AWS Services
+
+ Chapter 2 Designing Resilient Storage
+             Designing Resilient S3 Services,
+             Designing Resilient EBS Services,
+             Designing Resilient EFS Services, 
+             Designing Resilient Glacier Services
+
+Chapter 3 Designing Decoupling Mechanisms
+          Advantages of Decoupled Designs
+          Synchronous Decoupling
+          Asynchronous Decoupling
+
 
 
 
