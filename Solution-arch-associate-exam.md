@@ -17,7 +17,7 @@ Chapter 12 Networking Infrastructure for a Single VPC Application
 Part I: Domain 1: Design Resilient Architectures
 
  Chapter 1 The Fundamentals of AWS
-             Advantages of Cloud Technologies
+             Advantages of Cloud Technologies,
              An Overview of Key AWS Services
 
 
@@ -29,14 +29,13 @@ Part I: Domain 1: Design Resilient Architectures
 
 
 Chapter 3 Designing Decoupling Mechanisms
-             Advantages of Decoupled Designs
-             Synchronous Decoupling
+             Advantages of Decoupled Designs,
+             Synchronous Decoupling,
              Asynchronous Decoupling
 
-
 Chapter 4 Designing a Multitier Infrastructure
-             Single­Tier Architectures
-             Multitier Architectures
+             Single­Tier Architectures,
+             Multitier Architectures,
              The Classic Three­Tier Architecture
 
 Chapter 5 Designing High Availability Architectures
