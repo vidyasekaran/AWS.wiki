@@ -14,7 +14,7 @@ Chapter 12 Networking Infrastructure for a Single VPC Application
 
 ————————————————————————————————————————
 
-Part I: Domain 1: Design Resilient Architectures
+Part I: Domain 1: Design Resilient Architectures completed below.
 
  Chapter 1 The Fundamentals of AWS
              Advantages of Cloud Technologies,
@@ -51,11 +51,11 @@ Chapter 5 Designing High Availability Architectures
 
 ——————————————————————————-
 
-Domain 1: Design Resilient Architectures 34% 
+Domain 1: Design Resilient Architectures 34% completed in book.
 
-Domain 2: Define Performant Architectures 24% 
+Domain 2: Define Performant Architectures 24% need to start this.
 
-Domain 3: Specify Secure Applications and Architectures 26% 
+Domain 3: Specify Secure Applications and Architectures 26% Completed in book.
 
 Domain 4: Design Cost-Optimized Architectures 10% 
 
