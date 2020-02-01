@@ -4,7 +4,7 @@ Study plan
 2. Completed few whizlabs practise tests.
 3. Aws sol arch book Anthony sequrra book completed Domain 3 chapters 
 
-Part III: Domain 3: Specify Secure Applications and Architectures which includes below chapters
+Part III: Domain 3: Specify Secure Applications and Architectures (26%) which includes below chapters
 
 Chapter 10 Securing Application Tiers
 
@@ -12,9 +12,7 @@ Chapter 11 Securing Data
 
 Chapter 12 Networking Infrastructure for a Single VPC Application
 
-
-4. From same book completed, In design resilient arch completed chapter 1,2,3
-
+————————————————————————————————————————
 
 Part I: Domain 1: Design Resilient Architectures
 
@@ -41,7 +39,7 @@ Chapter 4 Designing a Multitier Infrastructure
              Multitier Architectures
              The Classic Three­Tier Architecture
 
-
+——————————————————————————-
 
 Domain 1: Design Resilient Architectures 34% 
 
