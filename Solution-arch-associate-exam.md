@@ -5,11 +5,16 @@ Study plan
 3. Aws sol arch book Anthony sequrra book completed Domain 3 chapters 
 
 Part III: Domain 3: Specify Secure Applications and Architectures which includes below chapters
+
 Chapter 10 Securing Application Tiers
+
 Chapter 11 Securing Data
+
 Chapter 12 Networking Infrastructure for a Single VPC Application
 
+
 4. From same book completed, In design resilient arch completed chapter 1,2,3
+
 
 Part I: Domain 1: Design Resilient Architectures
 
@@ -17,24 +22,24 @@ Part I: Domain 1: Design Resilient Architectures
              Advantages of Cloud Technologies
              An Overview of Key AWS Services
 
+
  Chapter 2 Designing Resilient Storage
              Designing Resilient S3 Services,
              Designing Resilient EBS Services,
              Designing Resilient EFS Services, 
              Designing Resilient Glacier Services
 
+
 Chapter 3 Designing Decoupling Mechanisms
              Advantages of Decoupled Designs
              Synchronous Decoupling
              Asynchronous Decoupling
 
+
 Chapter 4 Designing a Multitier Infrastructure
              Single­Tier Architectures
              Multitier Architectures
              The Classic Three­Tier Architecture
-
-
-
 
 
 
