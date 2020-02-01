@@ -28,6 +28,11 @@ Chapter 3 Designing Decoupling Mechanisms
              Synchronous Decoupling
              Asynchronous Decoupling
 
+Chapter 4 Designing a Multitier Infrastructure
+             Single­Tier Architectures
+             Multitier Architectures
+             The Classic Three­Tier Architecture
+
 
 
 
