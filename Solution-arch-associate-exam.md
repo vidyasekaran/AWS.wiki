@@ -24,9 +24,9 @@ Part I: Domain 1: Design Resilient Architectures
              Designing Resilient Glacier Services
 
 Chapter 3 Designing Decoupling Mechanisms
-          Advantages of Decoupled Designs
-          Synchronous Decoupling
-          Asynchronous Decoupling
+             Advantages of Decoupled Designs
+             Synchronous Decoupling
+             Asynchronous Decoupling
 
 
 
