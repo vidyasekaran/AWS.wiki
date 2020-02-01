@@ -56,7 +56,7 @@ Domain 5: Define Operationally Excellent Architectures 6%
 TOTAL 100%
 
 
-
+—————————————————————————++———-
 
 
 S3
