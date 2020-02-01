@@ -47,7 +47,9 @@ Chapter 5 Designing High Availability Architectures
 6. High Availability Storage Services
 7. High Availability Security Services
 8. High Availability Monitoring Services
+————————-
 
+Domain 2: Define Performant Architectures 24% need to start this.
 
 ——————————————————————————-
 
