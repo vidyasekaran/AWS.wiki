@@ -57,13 +57,14 @@ Chapter 12 Networking Infrastructure for a Single VPC Application
 
 ——————————————————————————-
 
-Domain 4: Design Cost­ Optimized Architectures
+Domain 4: Design Cost­ Optimized Architectures 10% completed
 ————————————————————————————————————————————
 
 Chapter 13 Cost­Optimized Storage
 Chapter 14 Cost­Optimized Compute
 
 
+Domain 5: Define Operationally Excellent Architectures 6% need to start
 
 
 
