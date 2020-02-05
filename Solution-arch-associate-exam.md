@@ -2,31 +2,20 @@ Study plan
 
 1. Completed whiz labs training session.
 2. Completed few whizlabs practise tests.
-3. Aws sol arch book Anthony sequrra book completed Domain 3 chapters 
+3. Aws sol arch book Anthony sequrra book completed
 
-Part III: Domain 3: Specify Secure Applications and Architectures (26%) which includes below chapters
-
-Chapter 10 Securing Application Tiers
-
-Chapter 11 Securing Data
-
-Chapter 12 Networking Infrastructure for a Single VPC Application
-
-————————————————————————————————————————
-
-Part I: Domain 1: Design Resilient Architectures completed below.
+Part I: Domain 1: Design Resilient Architectures completed below
+————————————————————————————————————————————————————————————————-
 
  Chapter 1 The Fundamentals of AWS
              Advantages of Cloud Technologies,
              An Overview of Key AWS Services
-
 
  Chapter 2 Designing Resilient Storage
              Designing Resilient S3 Services,
              Designing Resilient EBS Services,
              Designing Resilient EFS Services, 
              Designing Resilient Glacier Services
-
 
 Chapter 3 Designing Decoupling Mechanisms
              Advantages of Decoupled Designs,
@@ -49,25 +38,43 @@ Chapter 5 Designing High Availability Architectures
 8. High Availability Monitoring Services
 ————————-
 
-Domain 2: Define Performant Architectures 24% need to start this.
+Domain 2: Define Performant Architectures 24% completed.
+———————————————————————————————————————————————————————-
 
 Completed below
 
 Chapter 6 Choosing Performant Storage
-
-Need to read
-
 Chapter 7 Choosing Performant Databases
 Chapter 8 Improving Performance with Caching
 Chapter 9 Designing for Elasticity
 
+Part III: Domain 3: Specify Secure Applications and Architectures (26%) which includes below chapters
+————————————————————————————————————————————————————————————————————————————————————————————————————-
 
+Chapter 10 Securing Application Tiers
+Chapter 11 Securing Data
+Chapter 12 Networking Infrastructure for a Single VPC Application
 
 ——————————————————————————-
 
+Domain 4: Design Cost­ Optimized Architectures
+————————————————————————————————————————————
+
+Chapter 13 Cost­Optimized Storage
+Chapter 14 Cost­Optimized Compute
+
+
+
+
+
+
+
+
+————————————————————————————————————————————
+
 Domain 1: Design Resilient Architectures 34% completed in book.
 
-Domain 2: Define Performant Architectures 24% need to start this.
+Domain 2: Define Performant Architectures 24% completed.
 
 Domain 3: Specify Secure Applications and Architectures 26% Completed in book.
 
