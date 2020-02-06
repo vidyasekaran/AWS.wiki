@@ -1,3 +1,9 @@
+Aws ecs 
+https://youtu.be/pOal0uCrEaA
+
+We have eks or we can go for ecs. 2 deployment models available. Ec2 hosted and fargate.
+
+——————-
 Iam offers following features
 
 1. Centralized control of your aws account.
