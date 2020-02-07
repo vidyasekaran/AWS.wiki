@@ -11,6 +11,10 @@ We have eks or we can go for ecs. 2 deployment models available. Ec2 hosted and 
 Ecs part1 | ecs cluster demo | task | task definition | ec2 hosted ecs cluster
 https://youtu.be/oyWOkGPgaM0
 
+
+Install Jenkins in aws
+https://youtu.be/ieyuZDloaJE
+
 ——————-
 Iam offers following features
 
