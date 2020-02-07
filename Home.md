@@ -1,7 +1,14 @@
-Aws ecs 
+Knowledge India tube group
+
+ecs elastic container service
 https://youtu.be/pOal0uCrEaA
 
 We have eks or we can go for ecs. 2 deployment models available. Ec2 hosted and fargate.
+
+————————————————————————-
+
+Ecs part1 | ecs cluster demo | task | task definition | ec2 hosted ecs cluster
+https://youtu.be/oyWOkGPgaM0
 
 ——————-
 Iam offers following features
