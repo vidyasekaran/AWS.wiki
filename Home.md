@@ -4,7 +4,8 @@ https://youtu.be/ywHFXfuJoSU
 Create these services in aws and refer aws doc to know about all attributes, also learn faqs.
 Cloud front,workspace,directory services,lambda,keens is,cloud formation,ebs,cloudtrail,glacier,sns,sqs,ami ami snapshot,rds, apigateway,elastic cache,ec2,elb,autoscaling,s3, I am, userdata,cloudwatch,Vpc.
 
-
+Deploy containers using ecs andfargate
+https://youtu.be/w-nEmKwfrx8
 
 Knowledge India tube group
 
