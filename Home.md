@@ -1,6 +1,11 @@
 How to prepare for aws sol associate 
 https://youtu.be/ywHFXfuJoSU
 
+Create these services in aws and refer aws doc to know about all attributes, also learn faqs.
+Cloud front,workspace,directory services,lambda,keens is,cloud formation,ebs,cloudtrail,glacier,sns,sqs,ami ami snapshot,rds, apigateway,elastic cache,ec2,elb,autoscaling,s3, I am, userdata,cloudwatch,Vpc.
+
+
+
 Knowledge India tube group
 
 ecs elastic container service in simple terms Ec2 hosted and fargate comparision
