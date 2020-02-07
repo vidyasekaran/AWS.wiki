@@ -1,3 +1,6 @@
+How to prepare for aws sol associate 
+https://youtu.be/ywHFXfuJoSU
+
 Knowledge India tube group
 
 ecs elastic container service in simple terms Ec2 hosted and fargate comparision
