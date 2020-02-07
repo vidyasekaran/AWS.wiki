@@ -1,6 +1,7 @@
 Knowledge India tube group
 
-ecs elastic container service
+ecs elastic container service in simple terms Ec2 hosted and fargate comparision
+
 https://youtu.be/pOal0uCrEaA
 
 We have eks or we can go for ecs. 2 deployment models available. Ec2 hosted and fargate.
