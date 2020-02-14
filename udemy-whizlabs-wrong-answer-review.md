@@ -11,5 +11,7 @@ Q16. Instance in private subnet if need to access S3 document and does not allow
 
 Q 17. If a AWS service can tolerate failures and these instances are required only till the backlog is reduced. In such as scenario can go for spot instances. 
 
+Q19. If some one links our photos present in S3 - Remove public read access and use Signed URLS with expiry date.
+
 Q 30. If you have a fixed plan to use a service for say 2 to 3 years then go for Reserved Instances. but you should be commited to pay for either 1 year or 3 years.
 
