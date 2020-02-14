@@ -1,4 +1,4 @@
-Practise test 3
+CSA Practise test 3
 
 Q 6. Read replicas provide a complementary availability mechanism to amazon RDS Multi AZ Deployments. We can promote a read replica if the source DB instance fails. You can replicate db instance across aws regions as a part of your DR Strategy.This strategy complements synchronous replication, auto failure detection, and failover provided with multi AZ deployments.
 
