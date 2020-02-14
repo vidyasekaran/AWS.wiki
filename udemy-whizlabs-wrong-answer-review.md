@@ -13,5 +13,116 @@ Q 17. If a AWS service can tolerate failures and these instances are required on
 
 Q19. If some one links our photos present in S3 - Remove public read access and use Signed URLS with expiry date.
 
+Q 22. EC2 instance is running and support an application in a US region and you need to quickly provision the resource in another region 
+- Create EBS snapshot and then copy them to destination region.
+- Create AMIs for the underlying instance and copy them to destination region.
+
+Q 24. S3 is highly durable storage storing for audio and text files 
+
+Q 26. A companies on premise infra need to extend it to AWS cloud and ensure communication between 2 via internet.
+What should be setup in the on premise side? 
+
+Create a VPN connection between on premise and AWS. ( A VPN, or Virtual Private Network, allows you to create a secure connection to another network over the Internet).
+
+Incorrect answers..
+
+a. VPC Peering is networking connection between 2 VPC's that enables traffice btw them using ipv4 and ipv6.
+b. Virtual pvt gateway is the VPC side of VPN connection. we can use custom gateway on onpremise location.
+c. AWS direct connect - AWS Direct Connect is a cloud service solution that makes it easy to establish a dedicated network connection from your premises to AWS
+
+Q 27. To build Microservices architecture in AWS Cloud. you can use Lambda, ECS and API gateway.
+
+AWS Config is incorrect as it is a service that enables you to assess, audit, and evaluate the configurations of your AWS resources. Config continuously monitors and records your AWS resource configurations and allows you to automate the evaluation of recorded configurations against desired configurations.
+
+
 Q 30. If you have a fixed plan to use a service for say 2 to 3 years then go for Reserved Instances. but you should be commited to pay for either 1 year or 3 years.
+
+Q32. You are using cloudfront distribution to distribute content from S3 bucket. It is required that only particular users get access to certain content. how to acommplish?
+- Create cloudfront signed URLs and distribute it to the users.
+
+IAM related policies etc are wrong answers.
+
+Q33. You create VPC and setup EC2 instances in the subnet. To ensure EC2 instances are accesible from internet -
+attach Internet Gateway to VPC and add route destination as 0.0.0.0./0 and target as igw-id to the route table.
+
+Q34. A small company running windows os only leveraging amazon workspaces and amazon workmail, you want fully managed solution to set policies and provide user management what is the minimum required AWS Directory would you recomment?
+
+- Simple AD for limited functionality and compatibility with desired application. you can use simple ad as a standalone app in cloud ( Simple AD is a microservices active directory compatible with amazon AWS Directory service).
+
+Amazon WorkSpaces is a fully managed desktop computing service in the cloud that allows its customers to provide cloud-based desktops to their end-users. Through this the end users can access the documents, applications, and resources using devices of their choice such as laptops, iPad, Kindle Fire, or Android tablets.
+
+Amazon WorkMail is a secure, managed business email and calendar service with support for existing desktop and mobile email client applications. Amazon WorkMail gives users the ability to seamlessly access their email, contacts, and calendars using the client application of their choice, including Microsoft Outlook, native iOS and Android email applications, any client application supporting the IMAP protocol, or directly through a web browser.
+
+Q35. Your company planned to store confidential documents in S3 you need to make these documents available in another geo location.
+- Enable cross region replication for s3 bucket. Cross region replication is used for following reasons
+- Cross region replication enables replication data between distant AWS regions.
+
+Q36. You need stack based model in AWS, you need different stacks for production and development
+
+Use AWS OPS Works to define different layers for your application.
+
+AWS OpsWorks Stacks lets you manage applications and servers on AWS and on-premises. With OpsWorks Stacks, you can model your application as a stack containing different layers, such as load balancing, database, and application server. You can deploy and configure Amazon EC2 instances in each layer or connect other resources such as Amazon RDS databases. OpsWorks Stacks lets you set automatic scaling for your servers based on preset schedules or in response to changing traffic levels, and it uses lifecycle hooks to orchestrate changes as your environment scales. You run Chef recipes using Chef Solo, allowing you to automate tasks such as installing packages and programming languages or frameworks, configuring software, and more.
+
+Q41. dev team want to install db and web servers in ec2 and pull the latest version of DB and Webservers when launched.
+- Dev team to create and add script in the user data section when instance is launched.
+
+Q42. you have few set of EC2 instances doing various tasks which of the following you add it to stack for reliablity?
+SQS, SNS , cloudfront and ses.
+
+You can add SQS to decouple systems, reliable and highly scalable solutions. It helps you decouple your microservices.
+
+Q44. app deployed in 2 AZ need to be 100% up all times even if ELB, autoscaling fails. app to remain fully available even if any AZ goes down (ths states 100% availablity needed)
+
+- you can deploy in 3 AZ with autoscaling, set to handle min 50% peak load per zone.
+
+Q45. VPC need to be setup for company having both internet facing and internal facing and apps accessed over vpn.
+apps must levage up to 3 AZs for HA. how many subnets you will need to create within your VPC to accomodate these requirements.
+
+3 AZs per public and 3 pvt in each 3 of the AZs (one subnet per each AZ).
+
+
+Q48. Import existing vms in cloud which services to use?
+VM import/export.
+
+Q53. you have EC2 servers in multiple AZs, a dev team deployed new app that need to be accessed via VPC. you need to 
+provision connectivity between all these VPCs and make solution highly scalable and secure.
+
+Correct - Multiple VPCs then (network load balancer + aws private link)
+
+deploy network load balancer along with AWS privatelink to establish connectivity between vpcs in US-EAST1.
+Incorrect 
+
+VPC peering - only one client will be able to initiate request to server
+VPN connectivity is not scalable..
+
+Q55. You are adding a port to security group how much time will it take for it to effect?
+Instantly.
+
+Q57. Your company wants to use S3 bucket for web hosting - you are configuring multipe urls in CORs one of it is not able to access s3 bucket why?
+url was not correctly added as orgin site 
+
+Q58. file processing in S3 priority to be given for premium customers options?
+2 SQS queues 1 for high priority messages and another for default priority. service to poll for high priority followed by low priority.
+
+Q63. your deploying critical app in aws, you will need to ensure compliance and also need to monitor web apps log to identify malicious activity. you should use
+
+correct
+
+cloudwatch logs - monitor and access your logs from EC2 instances, aws cloudtrail and route53 , you can then retrieve associated log data from cloudwatch.
+
+aws config -
+
+cloudtrail - goverance, compliance, operational auditing and risk auditing, you can log and monitor continously and retain account activity related across aws. provides history of AWS account activity including action taken thru aws console, command line and aws service this simplifies security analysis, resource charge tracking and troubleshooting.
+
+incorrect
+vpc flow logs - capture traffice going to and from network interfaces in VPC can use this to troubleshooting why specific traffic is not hitting an instance.
+
+Q64. DB server should not be accessible to internet but only download patches.
+Setup db in pvt subnet conneting to internet via nat instance.
+
+Q65. you have both prod and dev based instances running in your VPC, devlopers should not accessible prod servers which is best for this?
+define tags to prod and dev servers and add Iam policy which allows access to specific tags.
+
+
+
 
