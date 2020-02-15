@@ -1,3 +1,116 @@
+Csa practise test 1
+
+3. Unpredictable upload of 3 gb files and metadata to be extracted and sometime 
+No file upload for many hours and several concurrent uploads too. Which arch is best for this. 
+
+Store file in s3 and use s3 event notification to invoke lambda function for file processing.
+
+5. Scenarios to be considered for elastic beanstalk 
+
+Web app using rds.
+Capacity provisioning and load balancing of website.
+We can distribute traffic to multiple targets ec2, containers, in addresses and lambda functions.
+Can handle varying load in single or multi az.
+
+
+Not suited for long running process ec2 is better choice.
+
+8. 2 tier prod env. Webserver in public subnet and dB in pvt. 3 party team to maintain dB server.
+
+Best solution is to deploy bastion host in public subnet.
+
+Incorrect
+
+Nat instance is to allow internet access for pet subnet but u cannot ssh from Internet to private subnet.
+Even bastion host in private host is incorrect as users will not be able to access it.
+
+10. Cloud formation drift deduction is used to check any config changed in live instance, however if the values are not shown “explicitly set the property values which can be same as default values.
+
+
+12. Web app connecting to rds MySQL dB instance running in vpc with default acl. Web server to be accessed from ssl and dB to be accessible from public subset.
+
+Create web server security group that allows http port 443 inbound traffic from anywhere 0.0.0.0.0/0 and apply it to web servers.
+
+For dB create security group that allows MySQL port 3306 inbound and Specify the source as the web server security group.
+
+
+23. Photo website unpredictable traffic for which auto scaling of multiple instance in place you need to optimise storage cost but no compromise on latency and image to be downloaded instantly.
+
+Use s3 intelligent tie ring storage class. This has 2 class of storage frequent and infrequent access it moves data between these tiers which will help save money.
+
+Wrong
+
+Onezone1a no protection in case of az failure and suitable for infrequently accessed data.
+
+Standard ia storage for infrequent access data and retrieval charges are applicable. No projection of data being accessed result in higher charges.
+
+Standard storage - operational overhead to setup storage class analytics and move object between several classes. Also since no projection of data access result in costly.
+
+
+24. Shared hosting of containers for several customers on amazon ecs. Container to use several aws services no access for different containers of customers. 
+
+Solution is setup Iam roles for tasks.
+
+
+Session data to be stored for web app.
+
+Solution
+
+Dynomodb nosql millisecond  latency document and key value store model.
+elastic cache which is a web service that provides in memory data store in cloud. 
+
+29. Ebs volume to support 180000 IOPS - EBS–Provisioned IOPS Ssd. 
+
+
+Increase in visibility timeout of 60s this will hide messages from other consumers for 60s.
+
+32. Which aws service can be hosted and scaled in which ngnix load balancer used.
+
+Ec2, beanstalk.
+
+
+33. Upload numerous images to s3 for optimum perf.
+
+Use sequential Id for prefix.
+Random prefixes won’t Increase performance.
+Hexadecimal hash for suffix and sequential I’d for suffix won’t increase performance.
+
+34. Get source address that accesses resources in private  subnet vpc flow logs can be used.
+
+Aws trusted advisor for Observing best practises by inspecting aws environment 
+To save money, improve system performance, reliably and closing security gaps. 
+
+36. 2 tier web app under go numerous dB schema change, acid compliant, no downtime for dB change.
+
+Aws Aurora.
+
+
+38. Encrypt data in redshift.
+
+Use aws kms customer default master key.
+Use hardware security module to manage top level encryption keys.
+
+40. Ec2 batch processing require max throughput fo 500 mibs 
+EBS  throughput optimised hdd.
+
+Provisioned is having high IOPS more than 16000 IOPS, GP Ssd supports upto 16000 IOPS. 
+Throughput HDd and cold support 500 and 250 IOPS respectively. 
+
+42. Apply need to migrate from nat instance to nategateway.
+Migrate from nat instance to nat gateway and host it in public subnet.
+
+Host dB application to support  Resource intensive read writes.
+
+EBS provisioned IOPS is best as IOPS is 16000 and go up to 64 k
+
+48. Ebs snapshot to backup EBS volumes 
+
+
+
+
+
+
+
 CSA Practise test 3
 
 Q 6. Read replicas provide a complementary availability mechanism to amazon RDS Multi AZ Deployments. We can promote a read replica if the source DB instance fails. You can replicate db instance across aws regions as a part of your DR Strategy.This strategy complements synchronous replication, auto failure detection, and failover provided with multi AZ deployments.
