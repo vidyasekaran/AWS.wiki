@@ -103,7 +103,22 @@ Host dB application to support  Resource intensive read writes.
 
 EBS provisioned IOPS is best as IOPS is 16000 and go up to 64 k
 
-48. Ebs snapshot to backup EBS volumes 
+48. Ebs snapshot to backup EBS volumes for bcp and snapshot to be made available in another region. 
+Create a snapshot and copy it in another region.
+
+49. To monitor api activities use cloud trail. CloudWatch metrics for metrics to be monitored and setup alarm activity to send out notification when the metrics reaches the threshold limit.
+
+Cloud trail is a webservice records api service and delivers log files to s3 bucket. The recorded information includes user identity,start time of api call,
+Source is address, request and response elements.
+
+When you use cloud watch metrics for elb you will get number of read request and latency out of the box.
+
+
+
+
+
+
+
 
 
 
