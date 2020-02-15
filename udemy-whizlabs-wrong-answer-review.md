@@ -114,14 +114,38 @@ Source is address, request and response elements.
 When you use cloud watch metrics for elb you will get number of read request and latency out of the box.
 
 
+50. Monitor api activity in all region and audit needs to be applied for future regions as well. 
+Ensure one cloud trail is enabled for all regions.
+
+52. Ec2 instance in pvt subnet to access s3 bucket ensure traffic doesn’t traverse to internet. 
+
+Use vpc endpoint.
 
 
+54. Expect lot of traffic in next 2 weeks in case of natural disaster during this time.  How do u reduce disruption.
+
+Route request to another instance using route53.
+
+55. Host static website for domain named mycompany.com 
+
+Use route53 with static website in s3. 
+Enter dns records from route53 in the domain registrar. 
+
+62. Use docker container to process critical and non critical data. How cost effectively u impl this.
+
+Use ecs for orchestration and a combination of spot for non critical and reserved instances for critical data for Underlying instances.
 
 
+64. Using 5 instances and use route 53 to route to random healthy web servers 
 
+Multivalue answer - route53 to respond to dns queries with upto 8 healthy records selected at random.
 
+Wrong 
+Simple routing policy for a single resource.
 
+Latency - resources in multiple locations and you want to route traffic to resources that provide best latency.
 
+Weighted - route to multiple resources in proportion you specify.
 
 
 
