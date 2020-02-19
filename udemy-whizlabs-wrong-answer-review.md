@@ -365,3 +365,5 @@ price for only what you provision.
 
 EBS volumes are designed for annual failure rate of b/w 0.1% to 0.2% which is 20 times more
 reliable than typical disks which failue rate is 4%. 
+
+Start from Q25.
