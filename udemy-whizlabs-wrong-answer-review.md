@@ -295,3 +295,17 @@ existing internet link & customer routers will set up a VPN connection to VGW. B
 will be configured between customer gateway router & VGW using unique BGP ASN at each
 location. VGW will receive prefixes from each location & re-advertise to other peers. Direct
 Connect links terminating on this VGW will also have connectivity with these locations via VGW.
+
+Question2 
+
+Application consists of EC2 instance hosting a web application. The Web app connects to 
+AWS RDS database. What should be used to ensure that the database layer is highly available?
+
+-> Enable multi AZ for the AWS RDS database. 
+It seems for AuroDB only we have read replica feature for other DB its multi AZ for HA.
+
+wrong
+enable read replica
+create another ec2 instance in another AZ and host a replica of db.
+create another ec2 instance in antoher AZ and host a replica of webserver.
+
