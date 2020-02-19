@@ -1,3 +1,10 @@
+Cluster Placement Groups Advantage and use (help improve the performance of your applications by placing Ec2 instance physically close to each other)
+
+https://www.quora.com/What-is-the-purpose-of-using-placement-groups-in-AWS
+
+AWS first released placements groups (currently called Cluster Placement Groups) to help improve the performance of your applications. Cluster Placement groups helps launch bunch on EC2 instances close to each other physical within the same AZ . Being close physically and within the same AZ helps it take advantage of high speed connectivity to provide low latency, high throughput access. This can really work well for applications exchanging lot of data and can provide high performance with collocation.
+
+
 Csa practise test 1
 
 3. Unpredictable upload of 3 gb files and metadata to be extracted and sometime 
@@ -309,3 +316,4 @@ enable read replica
 create another ec2 instance in another AZ and host a replica of db.
 create another ec2 instance in antoher AZ and host a replica of webserver.
 
+Q5. 
