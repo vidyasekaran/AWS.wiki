@@ -316,4 +316,52 @@ enable read replica
 create another ec2 instance in another AZ and host a replica of db.
 create another ec2 instance in antoher AZ and host a replica of webserver.
 
-Q5. 
+Q18. Developers are able to delete production based EC2 resources. What would you do to
+help fix this?
+
+Correct
+
+A. Tag the production instances with production-identifying tag and add resource-level
+permissions to the developers with an explicit deny on the terminate API call to instances
+with production tag.
+
+B. Create a separate AWS account and move the developers to that account.
+
+Creating a separate AWS account for developers will help the organization to facilitate
+the hightest level of resource and security isolation. 
+
+
+Incorrect
+
+you may feel MFA can be used by developer will means you are allowing developer to 
+delete the production based resources if they MFA CODE which is not recommended.
+MFA is additonal level of protection on top of username and password.
+
+Q 21. web app hosted in 2 tier behind  application load balancers. a new app is developed 
+for you which you need to analyze performance at each node.
+you are suggesting AWS XRAY but you should reduce cost. options.
+
+Correct
+D. Sampling at low rate
+
+InCorrect
+A. Sampling at default rate - conservative approach as u can customize for lower rate.
+B - Sampling at higher rate - incur additional cost.
+C - filter expression narror down results from number of traces scanned during a defined period.
+It will not affect the number of traces scanned.
+
+A company wants to achieve redundacy for its EBS volumes hosted in AWS in most 
+cost effective manner. how to achieve?
+
+Correct
+A. Nothing, since by default, EBS volumes are replicated within their Availablity Zones.
+
+As per docs - Amazon EBS provides persistent block storage volumes to be used with Amazon EC2 
+instances in the AWS cloud. Each amazon EBS volume is automatically replicated within its
+AZ to protect you from component failure, offering high availablity and durability.
+Amazon EBS volumes offer the consitent and low latency performance needed to run your workloads.
+With Amazon EBS, you can scale your usage up or down within minutes - all while paying a low
+price for only what you provision.
+
+EBS volumes are designed for annual failure rate of b/w 0.1% to 0.2% which is 20 times more
+reliable than typical disks which failue rate is 4%. 
