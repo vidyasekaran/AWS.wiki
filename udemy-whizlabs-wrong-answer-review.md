@@ -147,9 +147,6 @@ Latency - resources in multiple locations and you want to route traffic to resou
 
 Weighted - route to multiple resources in proportion you specify.
 
-
-
-
 CSA Practise test 3
 
 Q 6. Read replicas provide a complementary availability mechanism to amazon RDS Multi AZ Deployments. We can promote a read replica if the source DB instance fails. You can replicate db instance across aws regions as a part of your DR Strategy.This strategy complements synchronous replication, auto failure detection, and failover provided with multi AZ deployments.
@@ -276,5 +273,25 @@ Q65. you have both prod and dev based instances running in your VPC, devlopers s
 define tags to prod and dev servers and add Iam policy which allows access to specific tags.
 
 
+CSA Practise test 5
+--------------------
 
+Global pharma firm having  head office in washington & branch offices in chicago & paris.
+The firm has 2 tier intranet website deployed in US-East1 region & database servers 
+deployed on-premise at head office. It has a direct connect link to VPC and it is connected
+to chicago & paris via WAN links while each of these offices has separate internet links from 
+local ISP.
 
+Recently due to WAN issue it resulted in isolation of branch office from head office.
+
+what is the cost effective backup solution?
+
+- Using existing internet connection at chicago and paris, set up a VPN connection with 
+us-east-1 VGW advertising prefixes via BGP. EGP ASN should be unique at these locations.
+VGW at us-east-1 will re-advertise these prefixes to the washington office.
+
+using aws vpn cloudhub. VGW can be used to connect multiple locations. Each location using 
+existing internet link & customer routers will set up a VPN connection to VGW. BGP peering
+will be configured between customer gateway router & VGW using unique BGP ASN at each
+location. VGW will receive prefixes from each location & re-advertise to other peers. Direct
+Connect links terminating on this VGW will also have connectivity with these locations via VGW.
