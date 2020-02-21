@@ -1,3 +1,12 @@
+Nat Gateway setup allowing  Ec2 instance in pvt subnet to access internet to pull updates.
+
+1. Make sure natgateway is in public subnet and its "route" is pointing to internet gateway.
+2. Make sure your private gateway's route table default "route" pointing to natgateway.
+
+
+
+
+
 Cluster Placement Groups Advantage and use (help improve the performance of your applications by placing Ec2 instance physically close to each other)
 
 https://www.quora.com/What-is-the-purpose-of-using-placement-groups-in-AWS
