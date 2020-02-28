@@ -163,6 +163,48 @@ Latency - resources in multiple locations and you want to route traffic to resou
 
 Weighted - route to multiple resources in proportion you specify.
 
+CSA Practise test 2
+
+Q4. you company has set of Ec2 instances, you will need to monitor the states of the instances and record each state change. which step is right one?
+
+a. Use cloud watch logs to store the state change of the instances. (use cloudwatch logs you can collect,store, view and search logs from AWS and non AWS resources.
+
+b. Create Cloud watch alarm that monitors an amazon Ec2 instance. (Cloudwatch alarms can be used to trigger notification for any metrics. Alarms can go to autoscaling, EC2 actions (stop,terminate, recover or reboot) and SNS notifications.
+
+wrong
+
+I had choosen AWS LAmbda which cannot be used for monitoring.
+
+
+Q6. you have a VPC in paris and you have 3 subnets in 3 AZ's each AZ has a Ec2 instance. you are setting up ELB for 2 of the subnets? now how many private IPS you will be used by your ELB at the initial launch of ELB?
+
+Whenever we launch an ELB , the ELB service will create a node in each subnet (Private IPs are assigned for these nodes).
+
+Q7. you are using Dynamodb and whenever an item is modified in Dynamodb an immediate entry to be made in the application. how can this be accomplished?
+a. Use dynamodb streams to monitor change in the dynamodb.
+b. Trigger lambda function whenever modifications occurs in dynamodb.
+
+Wrong
+
+Cloudwatch to monitor for dynamodb and notify event to application.
+
+
+Q16. difference between cognito identity pool and federated identy providers
+Both used to authenticate users not service. both are independent of one another.
+
+Q17. you have nat gateway defined for your private ec2 instances. how wud you accomplish high availablity.
+Define another nat gateway in another AZ region.
+
+wrong
+create another natgateway and place it behind ELB.
+create nat gateway in another region.
+use autoscaling groups to scale nat gateway.
+
+
+
+
+
+
 CSA Practise test 3
 
 Q 6. Read replicas provide a complementary availability mechanism to amazon RDS Multi AZ Deployments. We can promote a read replica if the source DB instance fails. You can replicate db instance across aws regions as a part of your DR Strategy.This strategy complements synchronous replication, auto failure detection, and failover provided with multi AZ deployments.
