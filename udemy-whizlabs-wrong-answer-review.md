@@ -3,10 +3,6 @@ Nat Gateway setup allowing  Ec2 instance in pvt subnet to access internet to pul
 1. Make sure natgateway is in public subnet and its "route" is pointing to internet gateway.
 2. Make sure your private gateway's route table default "route" pointing to natgateway.
 
-
-
-
-
 Cluster Placement Groups Advantage and use (help improve the performance of your applications by placing Ec2 instance physically close to each other)
 
 https://www.quora.com/What-is-the-purpose-of-using-placement-groups-in-AWS
@@ -199,6 +195,69 @@ wrong
 create another natgateway and place it behind ELB.
 create nat gateway in another region.
 use autoscaling groups to scale nat gateway.
+
+
+Q18. you have Ec2 instance running in multi AZ you have NAT GATWAY defined for private instance and you want to make this highly available? how could this be accomplished?
+
+Right:  Create another Natgateway in another AZ.
+wrong: use autoscaling group to scale this NAT Gateway.
+
+Q23. you have set of Ec2 instances running behind ELB serving web application all you need to do is to replace failing
+vm which one will be used for health checking and dns failover features?
+
+1. use route53 health checks to monitor the endpoints. (route53 can be used for any service to get accessed via internet.
+this is ideal to monitor endpoint. you can enable health check for ip or dns and also specify regular internal to check
+
+
+Q31. Ec2 instances launced via autoscaling group in AWS, you notice Ec2 instances are not scaling on demand. which check
+should be done to ensure scaling occurs as expected?
+
+Right: 
+
+a. Ensure right metrics are used to trigger scale out.
+b. check your scaling polices to see whether more than one policy is triggered by the event.
+
+wrong
+ensure load balancer used
+ensure autoscaling health checks are being used.
+
+Q32. you have RDS running in pvt subnet with default ACL , webserver to be accessed over SSL and DB to be accessed only by webserver in public subnet. as an architect what is your recommendation?
+
+Ensure webserver security group allows mysql port 3306 inbound traffice from anywhere (0.0.0.0/0).
+
+Q39. a company has hyper v and vms and they want to migrate to AWS. what tool to use?
+right: AWS server migration service.
+
+wrong:
+aws migration tools
+db migration utility
+aws config tools.
+
+Q42. a company has set of resources hosted in AWS. ALL API activity to be monitored what service to be used?
+
+Right: AWS CloudTrail to monitor all API activity.
+
+Wrong:
+VPC Flow Logs
+AWS Trusted Advisor
+AWS Inspector.
+
+Q 43. you are planning to use docker on your EC2 instances,these instances will be launched in a VPC and will require access to ECR and S3 to download docker images. you have public and private subnets to launch EC2 instances. what would be helpful to ensure container orchestration traffic stays with in VPC?
+
+right:
+
+Use a gateway VPC endpoint to download images from S3 bucket.
+Use private link to connect to amazon ECS for control plane connectivity and ECR for downloading the docker images.
+
+Q44. company uses redshift in AWS , redshift cluster is to be used in cost effective manner ? what would you consider cost effective?
+Ensure unnecessary manual snapshots of the cluster are deleted.
+
+Q47. company has data hosted in onprem - running out of storage space. what allows easy extension of their data infra in AWS?
+use gateway cached volumes.
+
+
+
+
 
 
 
