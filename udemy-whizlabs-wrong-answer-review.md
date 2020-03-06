@@ -1,3 +1,30 @@
+Udemy practise exam 1
+
+1. Rearchitecting your prod env to stateless. State services u wud use.
+Right - elastic cache, dynamodb ,rds 
+Wrong - elb as it’s used to develop stateful services.
+
+2. Some one is trying to get access to vpc. Recommendations?
+Make use of os level logging tools iptables, log events to cloud watch or s3.
+Setup flow log for group of instances and forward them to s3 or CloudWatch.
+
+VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. Flow log data can be published to Amazon CloudWatch Logs or Amazon S3. After you've created a flow log, you can retrieve and view its data in the chosen destination.
+
+3. How public is address is managed in the instance session 
+It is not managed in the instance instead it is a network address translation applied on private in address.
+
+
+ 4. After selecting righ ebs volume type what other can be done to increase performance.
+
+Period of low use take snapshot of HDd based volumes.
+Select right ec2 tone optimised for the Selected ebs volume type.
+Strip volume together in raid 0 configuration.
+
+
+5. Public subnet within vpc is the one entry in routing table that uses internet gateway.
+
+
+
 Nat Gateway setup allowing  Ec2 instance in pvt subnet to access internet to pull updates.
 
 1. Make sure natgateway is in public subnet and its "route" is pointing to internet gateway.
