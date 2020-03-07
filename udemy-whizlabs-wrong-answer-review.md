@@ -24,7 +24,6 @@ Strip volume together in raid 0 configuration.
 5. Public subnet within vpc is the one entry in routing table that uses internet gateway.
 
 
-
 Nat Gateway setup allowing  Ec2 instance in pvt subnet to access internet to pull updates.
 
 1. Make sure natgateway is in public subnet and its "route" is pointing to internet gateway.
@@ -35,6 +34,23 @@ Cluster Placement Groups Advantage and use (help improve the performance of your
 https://www.quora.com/What-is-the-purpose-of-using-placement-groups-in-AWS
 
 AWS first released placements groups (currently called Cluster Placement Groups) to help improve the performance of your applications. Cluster Placement groups helps launch bunch on EC2 instances close to each other physical within the same AZ . Being close physically and within the same AZ helps it take advantage of high speed connectivity to provide low latency, high throughput access. This can really work well for applications exchanging lot of data and can provide high performance with collocation.
+
+6. About sqs- sqs uses multiple host and each host holds only a portion of all the messages. Messages were not delivered in the order it is generated. If someone abandons the message It is offered in the queue again, in order 
+To ensure no message is lost a message will persist in the sqs queue it is proceessed successful. 
+With a standard queue delivered at least once and fifo delivery is not guaranteed 
+
+7. Which of the following gives 11 * 9 s durability.
+Standard, standard infrequent access, one zone infrequent access.
+Reduced redundancy alone doesn’t provide 11*9s durability so answer that contains it is not correct.
+Ed 
+
+8. You have ebs volume attached to ec2 and you must ensure data is encrypted which of the below option allow.
+
+Use native data encryption tools such as windows bitlocker.
+Use 3rd party volume encryption tools.
+Ebs volumes Adan be encrypted but they are not encrypted by default. SSL certificates will only be useful to encrypt data in transit. 
+
+
 
 
 Csa practise test 1
