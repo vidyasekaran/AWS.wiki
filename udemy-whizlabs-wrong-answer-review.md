@@ -51,14 +51,81 @@ Use 3rd party volume encryption tools.
 Ebs volumes Adan be encrypted but they are not encrypted by default. SSL certificates will only be useful to encrypt data in transit. 
 
 
+9. You have sensitive autoscaling group and you expect it to scale in during holiday season, which is in different regions, from different ami, different 
+CPU and memory utilisation, all running in different days. Which instance is the 1st to shutdown. 
+
+The instance in az-c with oldest launch configuration will terminate first.
+
+10. Spread placement group can only have 7 running instances per availability zone.
 
 
+11. In performance related question find the bottleneck.
+Elastic cache, CloudFront can help improve performance, changing autoscaling policies will not help improve performance as the perf issue is due to dB instead of front end. 
+
+Provisioned IOPS won’t help here.
+
+12. How to prevent accidental data loss in s3.
+Enable s3 versioning and Mfa delete on the bucket.
+
+
+13. DB supported by aws.
+Aurora, oracle, Maria, MySQL, Postgres.
+
+14. Using direct connect u connected your on premise with vpc. However u r not able to connect to on premise from aws ec2.
+
+U have no roots connecting your vpc to on premise data center. You need to add this route to the routing table and enable propagation on virtual private gateway.
+
+15. You store pdf in rds user base increased and so it’s taking very long time to access pdfs how to fix this without code change.
+
+A. caching content is not always effective you need to find next best.
+B. Evaluate rds dB risk and benefit associated with rds upgrade. 
+C. Create rds read replicas and additional web instances across all availabilty zones.
+
+
+16. Valid dynamo dB header attributes.
+Content type, x-Amz-target,x-amz-date,host.
+
+17. Sqs short polling return empty response, long polling does not return a response until a message comes in 
+
+18. Ec2 instance in dedicated hosting which of the following modes u r able to transition between stopping the instance and starting it again?
+
+Dedicated and host.
+
+19. Visibility timeout in sqs message in fifo.
+
+12 hours.
+
+20. You need to ensure that application in custom vpc can communicate back to on premise data center.
 Csa practise test 1
 
 3. Unpredictable upload of 3 gb files and metadata to be extracted and sometime 
-No file upload for many hours and several concurrent uploads too. Which arch is best for this. 
+No file upload for many hours and several concurrent uploads too. Which arch is best for this. You can do this either by site to site vpn or direct connect. It will be using internal up address range so you need to make sure it do not overlap.
 
+21. You need to create identical copy of prod For dr purposes which among below component you need not recreate as it is a available globally universal across the console.
+
+Route53, Iam.
+Ec2 keypair,security groups and elb are region specific.
+
+
+22. You are migrating and you have set up 15 users in iam what are further steps.
+Generate passwords for each user and give these passwords to system admin. 
+Have each user Set up mfa once they login into aws console.
+
+
+23. Moving user data from disk to s3 each user data to be stored in folders and ad to authenticate what are subsequent steps?
+
+Create iam role.
+Create federation proxy or identity provider.
+Use aws security token to create temp token.
+
+
+
+24. When you design dynamo dB u need to take care of how to handle stale data and avoid paying for high provisioned throughput for infrequently used data and how to design portioned key to distribute io across portion and avoid bottleneck. 
+
+So insert a calculated hash in front of date time value in the partition key to force dynamo dB to use partition in parallel.
 Store file in s3 and use s3 event notification to invoke lambda function for file processing.
+
+
 
 5. Scenarios to be considered for elastic beanstalk 
 
