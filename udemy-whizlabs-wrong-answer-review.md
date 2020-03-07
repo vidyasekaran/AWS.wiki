@@ -125,6 +125,51 @@ Use aws security token to create temp token.
 So insert a calculated hash in front of date time value in the partition key to force dynamo dB to use partition in parallel.
 Store file in s3 and use s3 event notification to invoke lambda function for file processing.
 
+25. Interns deleting s3 how to prevent this accidental data loss. what to do.
+
+Enable versioning and enable mfa delete on bucket.
+Access s3 using signed url is incorrect here..
+
+26. Nat gateway perf Improvement.
+
+If the proxy server is in public then it may not able to handle network throughput so make it large if it’s in private increase nat instance to gateway.
+
+ 
+27. Using s3 without filegateway in front wud be major impact to users Ina shared document pools. Lifecycle mgmt and infrequent access storage is available both to s3 and efs however using efs with windows is not supported. Filegateway does not support Iscsi in the client side.
+
+28. Remember CloudWatch default metrics memory usage is not shows you will need to go for custom CloudWatch metrics.
+
+In shared model you can see instance but how much memory used cannot be seen, in case of cpu u can see how much cpu used but cannot see for what for you are using.
+
+29 using direct connect and connecting from on premise to corporate network in vpc b . You are peering vpc a and vpc b, in vpc b you establish internet gateway connection and direct connect. Will vpc a be able to connect to internet.
+
+Vpc peering does not support edge to edge routing. Vpc peering only route traffic between source and destination vpc.
+
+
+30. strategies for dynamo dB perf.
+
+Partition dB across multiple nodes.
+Store data in solid state disks.
+Dynamo dB uses parallel processing to achieve performance. You visualise each partition as independent dB server of fixed size. Each responsible for defined block of data. It is called sharing in dB term. No mention of read replicas or EBS–Optimized but specific about Ssd. Caching in front of dynamo dB is an option but it is not inherent to Ddb.
+
+31. Valid s3 data encryption options.
+
+Sse c, ssekms,
+Client lib such amazon s3 encryption client.
+Server side encryption sse s3.
+
+32. Valid route53 routing policies.
+
+Simple,latency, weighted.
+
+2 reasons for popularity of public clouds.
+No deal of collateral damage of failed experiments.
+No upfront commitment and can try new ideas.
+
+33. Which aws service allow native encryption of data.
+S3, efs, ebs.
+
+Wrong elastic cache for memcached.
 
 
 5. Scenarios to be considered for elastic beanstalk 
