@@ -413,19 +413,15 @@ right:
 Use a gateway VPC endpoint to download images from S3 bucket.
 Use private link to connect to amazon ECS for control plane connectivity and ECR for downloading the docker images.
 
+Note: gateway vpc endpoint provides secure access to s3 and dynamo dB without routing via internet. When gateway endpoint is created vpc endpoint is created along with the addition of s3 prefix in routing table pointing to vpcendpoint. 
+
+Note: aws private link provides secure private access to various aws services by adding elastic network interface within a vpc. Aws creates local regional dns entry which resolves to local is address assigned to eni.
+
 Q44. company uses redshift in AWS , redshift cluster is to be used in cost effective manner ? what would you consider cost effective?
 Ensure unnecessary manual snapshots of the cluster are deleted.
 
 Q47. company has data hosted in onprem - running out of storage space. what allows easy extension of their data infra in AWS?
 use gateway cached volumes.
-
-
-
-
-
-
-
-
 
 
 CSA Practise test 3
