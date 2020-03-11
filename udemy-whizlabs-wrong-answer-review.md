@@ -380,6 +380,12 @@ Q32. you have RDS running in pvt subnet with default ACL , webserver to be acces
 
 Ensure webserver security group allows mysql port 3306 inbound traffice from anywhere (0.0.0.0/0).
 
+Q36. Select correct reg kms.
+A. Data encrypted at rest.
+
+B. Only kms generated keys can be used to encrypted or decrypted. ( this is wrong. Data can be encrypted by aws keys or keys provided by your company).
+C. Data is encrypted when it is in s3 while in transit ssl can be used. 
+
 Q39. a company has hyper v and vms and they want to migrate to AWS. what tool to use?
 right: AWS server migration service.
 
