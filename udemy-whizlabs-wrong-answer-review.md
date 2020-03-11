@@ -386,6 +386,9 @@ A. Data encrypted at rest.
 B. Only kms generated keys can be used to encrypted or decrypted. ( this is wrong. Data can be encrypted by aws keys or keys provided by your company).
 C. Data is encrypted when it is in s3 while in transit ssl can be used. 
 
+38. Redshift cluster in aws you should ensure all traffic does not go through internet.
+Enable amazon redshift enhanced routing. 
+
 Q39. a company has hyper v and vms and they want to migrate to AWS. what tool to use?
 right: AWS server migration service.
 
