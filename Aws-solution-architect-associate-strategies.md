@@ -1,3 +1,19 @@
+Aws exam blueprint guide for readiness
+https://aws.amazon.com/certification/certification-prep/
+
+Study tip: Focus on the following whitepapers
+
+AWS Well-Architected webpage (various whitepapers linked)
+
+Browse our list to familiarize yourself with commonly raised questions and issues.
+
+Study tip: Focus on the following FAQs
+
+Amazon EC2 || Amazon S3 || Amazon VPC || Amazon Route 53 || Amazon RDS || Amazon SQS
+
+
+
+
 https://blog.usejournal.com/5-tips-passing-the-aws-solutions-architect-associates-in-2019-38c35ad39b0a
 
 1. The Process Of Elimination.
