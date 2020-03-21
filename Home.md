@@ -1,3 +1,7 @@
+
+Reading faqs for ec2 start from networking and security
+https://aws.amazon.com/ec2/faqs/
+
 How to prepare for aws sol associate 
 https://youtu.be/ywHFXfuJoSU
 
