@@ -16,3 +16,11 @@ Answer to Q6: A,C Go back to Question 6 The global news website has a problem wi
 
 Option B is incorrect as AWS Storage Gateway is used for storage. 
 Option D is incorrect as this would be costly and totally unnecessary considering that you can use Amazon CloudFront and ElastiCache to improve the performance of the website.
+
+Question 10 : Following advice from your consultant, you have configured your VPC to use Dedicated hosting tenancy. A subsequent change to your application has rendered the performance gains from dedicated tenancy superfluous, and you would now like to recoup some of these greater costs. How do you revert to Default hosting tenancy? ​ 
+A) Use the AWS CLI to modify the Instance Placement attribute of each instance and the VPC tenancy attribute of the VPC 
+B) Nothing - it is not possible to move from a dedicated tenancy to a default tenancy
+C) Create AMIs of all your instances. Create a new VPC with Default as the hosting tenancy attribute and use them to create new instances using Default tenancy. 
+D) Create AMIs of all your instances and use them to create new instances using Default hosting.
+Answer a) 
+Once a VPC is set to Dedicated hosting, it can be changed back to default hosting via the CLI, SDK or API. Note that this will not change hosting settings for existing instances, only future ones. Existing instances can be changed via CLI, SDK or API but need to be in a stopped state to do so Go back to Question 10
