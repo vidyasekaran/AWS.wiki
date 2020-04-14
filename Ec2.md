@@ -13,3 +13,6 @@ C) Use Amazon ElastiCache for the website's in-memory data store or cache.
 D) Deploy the website to all regions in different VPCs for faster processing.
 
 Answer to Q6: A,C Go back to Question 6 The global news website has a problem with latency considering that there are a lot of readers of the site from all parts of the globe. In this scenario, you can use a content delivery network (CDN) which is a geographically distributed group of servers which work together to provide fast delivery of Internet content. And since this is a news website, most of its data are read-only, which can be cached to improve the read throughput and avoid the repetitive requests from the server. In AWS, Amazon CloudFront is the global content delivery network (CDN) service that you can use and for web caching, Amazon ElastiCache is the suitable service. Hence, the answers here are Options A and C.
+
+Option B is incorrect as AWS Storage Gateway is used for storage. 
+Option D is incorrect as this would be costly and totally unnecessary considering that you can use Amazon CloudFront and ElastiCache to improve the performance of the website.
