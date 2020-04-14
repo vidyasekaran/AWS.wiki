@@ -1,0 +1,7 @@
+Question 2: You are managing an online platform which allows people to easily buy, sell, spend, and manage their cryptocurrency. To meet the strict IT audit requirements, each of the API calls on all of your AWS resources should be properly captured and recorded. You used CloudTrail in your VPC to help you in the compliance, operational auditing, and risk auditing of your AWS account.    In this scenario, where does CloudTrail store all the logs that it creates? 
+A) DynamoDB B) An RDS instance C) Amazon Redshift D) Amazon S3
+
+Answer to Q2: D Go back to Question 2 CloudTrail is enabled on your AWS account when you create it. When activity occurs in your AWS account, that activity is recorded in a CloudTrail event. You can easily view events in the CloudTrail console by going to Event history. Event history allows you to view, search, and download the past 90 days of supported activity in your AWS account.
+
+account. In addition, you can create a CloudTrail trail to further archive, analyse, and respond to changes in your AWS resources. A trail is a configuration that enables delivery of events to an Amazon S3 bucket that you specify. You can also deliver and analyse events in a trail with Amazon CloudWatch Logs and Amazon CloudWatch Events. You can create a trail with the CloudTrail console, the AWS CLI, or the CloudTrail API. The rest of the answers are incorrect. Options A and B are for database, Option C is used for data warehouse that scales horizontally and allows you to store terabytes and petabytes of data.
+
