@@ -1,3 +1,4 @@
+
 1. You are an IT Consultant for an advertising company and are currently working on a proof of concept project that automatically provides SEO analytics for their clients. Your company has a VPC in AWS that operates in dual-stack mode in which IPv4 and IPv6 communication is allowed. You deployed the application to an Auto Scaling group of EC2 instances with an Application Load Balancer in front that evenly distributes the incoming traffic. You are ready to go live but you need to point your domain name (tutorialsdojo.com) to the Application Load Balancer.    In Route 53, which record types will you use to point the DNS name of the Application Load Balancer? (Choose 2) 
 
 A) Non-Alias with a type “A” record set 
