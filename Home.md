@@ -5,6 +5,8 @@ https://portal.tutorialsdojo.com/all-courses/?catid=42
 used dolphined course and mock test from John Bonso
 purchased Jon Bonso and Neal Davis) 
 
+Just passed the exam with 900+ thanks to these tests. I used the course by Stephane Maarek which was excellent. Then I did each practice exam only once and mostly got just around 70. No need to redo the exams to get a better score as now you would be answering from memory of the correct answer. Even 60 is ok don't worry, key thing is to read through the explanations of the questions you got wrong but also those you get right will really help. Finally I read the cheat sheets on ....https://tutorialsdojo.com/aws-cheat-sheets/ .... just before the exam and that was it. Thanks again Jon.
+
 Reading faqs for ec2 start from networking and security
 https://aws.amazon.com/ec2/faqs/
 
