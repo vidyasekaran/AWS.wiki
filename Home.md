@@ -2,6 +2,9 @@ Aws solution architect cheat sheet and other important links
 https://portal.tutorialsdojo.com/all-courses/?catid=42
 
 
+used dolphined course and mock test from John Bonso
+purchased Jon Bonso and Neal Davis) 
+
 Reading faqs for ec2 start from networking and security
 https://aws.amazon.com/ec2/faqs/
 
