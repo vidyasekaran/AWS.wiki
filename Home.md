@@ -1,3 +1,15 @@
+Ideas as to what to learn for aws solution architect associate
+
+I agree with CJ: knowing S3 (in different usage scenarios), ELB, SQS, CloudFormation (a basic understanding), AutoScaling, EC2 and IAM is key to pass the exam. Before sitting for the certification, I’d also try to focus on:
+
+The difference in use cases between Simple Workflow (SWF), Simple Queue Services (SQS), and Simple Notification Services (SNS).
+How to use various EBS volume configurations and snapshots to optimize I/O performance and data durability.
+How to configure and troubleshoot a VPC inside and out (including basic IP subnetting). Note that VPC is one of the more complex components of AWS and you cannot pass this exam without knowing how it works.
+Knowledge of Content Delivery Networks (CDN).
+Understanding of Relational Database Management System (RDBMS) and NoSQL.
+
+—————————————————————————————-
+
 Aws solution architect cheat sheet and other important links
 https://portal.tutorialsdojo.com/all-courses/?catid=42
 
