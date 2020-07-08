@@ -6,3 +6,13 @@ https://medium.com/oril/uploading-files-to-aws-s3-bucket-using-spring-boot-483fc
 
 git : https://github.com/IhorSokolyk/SpringBootS3Bucket
 Local source code : D:\workspace\SpringBootS3Bucket-master
+
+
+RDS MYSQL DB
+
+
+Follwed below steps with its code provided set up in local : D:\workspace\spring-boot-jpa setup in D:\workspace\Microservice.  
+Need to setup Mysql in RDS and modify url details in application.properties and deploy it in ElasticBeanstalk in AWS. follow
+https://arnoldgalovics.com/deploying-a-simple-spring-boot-with-mysql-app-to-aws-using-elastic-beanstalk/
+
+https://examples.javacodegeeks.com/enterprise-java/spring/boot/spring-boot-jpa-mysql-example/
