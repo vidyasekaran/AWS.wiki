@@ -12,7 +12,11 @@ RDS MYSQL DB
 
 
 Follwed below steps with its code provided set up in local : D:\workspace\spring-boot-jpa setup in D:\workspace\Microservice.  
+
 Need to setup Mysql in RDS and modify url details in application.properties and deploy it in ElasticBeanstalk in AWS. follow
 https://arnoldgalovics.com/deploying-a-simple-spring-boot-with-mysql-app-to-aws-using-elastic-beanstalk/
-
 https://examples.javacodegeeks.com/enterprise-java/spring/boot/spring-boot-jpa-mysql-example/
+
+
+Used below to deployed microservices which accesses mysql in aws ec2 and hit using postman and it was sucess.
+https://www.javacodegeeks.com/2019/10/deploy-spring-boot-application-aws-ec2-instance.html
