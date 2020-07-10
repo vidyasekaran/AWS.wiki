@@ -18,7 +18,7 @@ https://arnoldgalovics.com/deploying-a-simple-spring-boot-with-mysql-app-to-aws-
 https://examples.javacodegeeks.com/enterprise-java/spring/boot/spring-boot-jpa-mysql-example/
 
 Local source code : D:\workspace\spring-boot-jpa
-
+git : https://github.com/galovics/aws-elasticbeanstalk-spring-boot
 FileZilla was used to move files from local to aws ec2
 
 Used below to deployed microservices which accesses mysql in aws ec2 and hit using postman and it was sucess.
