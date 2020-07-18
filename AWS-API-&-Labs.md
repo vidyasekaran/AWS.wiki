@@ -29,7 +29,8 @@ ECS Setup through AWS Management Console
 
 Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & Stephane Maarek) - Follow along these sections and you will finally create ECS clusters resource etc using cloudformation. 
 
-Section 3 : ECS Quick Start (manual creation of ECS, later sections do this thru cloudformation)
+Section 3 : ECS Quick Start (manual creation of ECS container thru wizard, later sections do this thru cloudformation)
+a. creating ecsuser in iam and nginx webserver in EC2.
 
 Section 5 : ECS Cluster setup
 
