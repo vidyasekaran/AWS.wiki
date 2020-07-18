@@ -75,6 +75,13 @@ Bun in Production we the architecture will be  2 public EC2 instances having NAT
 NAT used to patch the ECS softwares from internet and ALB for users to access services.
 
 
+For ECS using EC2 launch types we need create roles for below purpose if not created it is automatically created.
+
+a. EC2Role - allows ECS agent to communicate with ECS and ECR.
+b. ECSRole - authorizes ECS to manage resources on our behalf.
+c. ECSTaskExecutionRole - Role attached to ECS tasks.
+d. AutoScalingRole - to allow autoscaling to inspect stats and adjust scalable targets.
+
 
 
 
