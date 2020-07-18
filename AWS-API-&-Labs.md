@@ -23,3 +23,12 @@ FileZilla was used to move files from local to aws ec2
 
 Used below to deployed microservices which accesses mysql in aws ec2 and hit using postman and it was sucess.
 https://www.javacodegeeks.com/2019/10/deploy-spring-boot-application-aws-ec2-instance.html
+
+
+ECS Setup through AWS Management Console
+
+Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & Stephane Maarek)
+
+Section 5 : ECS Cluster setup
+
+18. ECS Cluster Setup via AWS Management Console
