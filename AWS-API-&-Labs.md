@@ -32,3 +32,56 @@ Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & 
 Section 5 : ECS Cluster setup
 
 18. ECS Cluster Setup via AWS Management Console
+
+1. Setting up EC2 based ECS Cluster 
+
+NOTE:- Remember both clusters are exchangable even if you have created  ECS as launch type as EC2  later on you can run task and services in fargate.
+
+Create AWS components as below.
+
+In a VPC we have 2 subnets in different A-Zs in an auto scaling group.
+
+How do you create a ECS Cluster
+
+1. ECS Cluster is a logical grouping of EC2 instances.
+2. EC2 instances run the ECS Agent (Docker Container).
+3. ECS Agents registers the instance to ECS Cluster.
+4. the EC2 instance run a special AMI, made specifically for ECS.
+
+
+ECS Cluster + Iam setup
+
+To get started with ECS you need a cluster, we are going to see 3 ways of creating ECS cluster - but all yield same result.
+We will setup IAM roles.
+
+1. We are going to create an EC2 instance with a special AMI to create ECS Agent (which is docker container).
+2. We are going to Ec2 instance profile to this EC2 ECS Agent - reason is to enable 
+
+                            a. To register ECS Agent with ECS Service 
+                            b. ECS Agent to sent Logs to Cloud Watch.
+                            c. Get images from ECR Service.
+
+3. Once the ECS Agent is fully functional we are going to run tasks A,B,C etc
+
+ECS Task A on EC2 instance (Need to assign ECS Task Role A- enable to run its own API example : put objects in S3. 
+ECS Task B on EC2 instance (Need to assign ECS Task Role B- which invoke a service on another EC2 instance).
+
+
+Architecture for lab 
+
+A VPC having  2 public EC2 instances in different availablity zones and ECS installed on both of them.
+
+Bun in Production we the architecture will be  2 public EC2 instances having NAT Gateway and ALB and 2 private subnet having ECS cluster.
+NAT used to patch the ECS softwares from internet and ALB for users to access services.
+
+
+
+
+
+
+
+
+
+
+
+
