@@ -27,7 +27,9 @@ https://www.javacodegeeks.com/2019/10/deploy-spring-boot-application-aws-ec2-ins
 
 ECS Setup through AWS Management Console
 
-Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & Stephane Maarek)
+Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & Stephane Maarek) - Follow along these sections and you will finally create ECS clusters resource etc using cloudformation. 
+
+Section 3 : ECS Quick Start (manual creation of ECS, later sections do this thru cloudformation)
 
 Section 5 : ECS Cluster setup
 
@@ -67,7 +69,7 @@ ECS Task A on EC2 instance (Need to assign ECS Task Role A- enable to run its ow
 ECS Task B on EC2 instance (Need to assign ECS Task Role B- which invoke a service on another EC2 instance).
 
 
-Architecture for lab 
+Architecture for lab (We are using cloud formation template to create the infrastructure)
 
 A VPC having  2 public EC2 instances in different availablity zones and ECS installed on both of them.
 
@@ -85,6 +87,7 @@ c. ECSTaskExecutionRole - Role attached to ECS tasks.
 d. AutoScalingRole - to allow autoscaling to inspect stats and adjust scalable targets.
 
 
+We now create VPC - Subnets - Internet Gateway
 
 
 
