@@ -39,7 +39,21 @@ V) AWS SNS - create a sns topic in aws and create email subscribtion - confirm i
 https://www.youtube.com/watch?v=lF7Ba4-8ER4
 https://github.com/Java-Techie-jt/springboot-aws-sns
 
-VI) Install Jenkins in windows and started
+VI) Install Jenkins in windows and started - Setup CICD from my git - https://github.com/vidyasekaran/springboot-aws.git
+Configured jenkins to pickup the git code and build as on when it is commited.
+
+Fist time commit 
+
+git init
+git status
+git add *
+git commit -m "first commit"
+git remote add origin https://github.com/vidyasekaran/springboot-aws.git
+git push -u origin master
+
+
+Resources refered
+
 https://github.com/Java-Techie-jt
 
 Installed Generic package war from https://www.jenkins.io/download/
