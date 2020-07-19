@@ -35,6 +35,10 @@ IV) AWS SQS Queue creation and send message to queue from springboot app.
 https://www.youtube.com/watch?v=q3zo3YREfJI
 https://github.com/Java-Techie-jt/springboot-aws-sqs
 
+V) AWS SNS - create a sns topic in aws and create email subscribtion - confirm it and send notification from springboot application.
+https://www.youtube.com/watch?v=lF7Ba4-8ER4
+https://github.com/Java-Techie-jt/springboot-aws-sns
+
 IV) ECS Setup through AWS Management Console
 
 Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & Stephane Maarek) - Follow along these sections and you will finally create ECS clusters resource etc using cloudformation. 
