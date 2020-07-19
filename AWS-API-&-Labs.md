@@ -24,10 +24,11 @@ Used below to deployed microservices which accesses mysql in aws ec2 and hit usi
 https://www.javacodegeeks.com/2019/10/deploy-spring-boot-application-aws-ec2-instance.html
 
 
-III)  Deploy Dynomobd using AWS ElasticBeanStalk
+III)  Deploy Dynomobd springboot application using AWS ElasticBeanStalk and person crud operations
 
+https://medium.com/@javatechie
 https://www.youtube.com/watch?v=E0-P978Yqdw
-
+https://github.com/Java-Techie-jt/springboot-dynamodb-example
 
 
 
