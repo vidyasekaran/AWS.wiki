@@ -46,7 +46,7 @@ VI) Install Jenkins in windows and started - Setup CICD from my git - https://gi
 
 3. Done- Building Docker Images using Jenkins step by step https://www.youtube.com/watch?v=mszE-OCI2V4&list=PLVz2XdJiJQxwS0BZUHX34ocLTJtRGSQzN&index=4
 
-plugin need to be added in jenkins - CloudBees Docker Build and Publish and CloudBees Docker Build and Publish (to integrate with docker)
+3 plugins need to be added in jenkins - CloudBees Docker Build and Publish, Docker Build and Publish (to integrate with docker) amd docker build step
 
 https://github.com/Java-Techie-jt/docker-jenkins-integration-sample/
 
