@@ -44,7 +44,9 @@ VI) Install Jenkins in windows and started - Setup CICD from my git - https://gi
 1. Configured a single job to pickup the git code and build as on when it is commited.
 2. Created pipleline by creating each job and setup a pipleline. 2 jobs were setup one to build,install and 2nd one to test the code.
 
-3. Need to do - Building Docker Images using Jenkins step by step https://www.youtube.com/watch?v=mszE-OCI2V4&list=PLVz2XdJiJQxwS0BZUHX34ocLTJtRGSQzN&index=4
+3. Done- Building Docker Images using Jenkins step by step https://www.youtube.com/watch?v=mszE-OCI2V4&list=PLVz2XdJiJQxwS0BZUHX34ocLTJtRGSQzN&index=4
+
+plugin need to be added in jenkins - CloudBees Docker Build and Publish
 
 https://github.com/Java-Techie-jt/docker-jenkins-integration-sample/
 
