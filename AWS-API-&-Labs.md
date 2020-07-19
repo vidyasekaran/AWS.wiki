@@ -45,6 +45,9 @@ Installed Generic package war from https://www.jenkins.io/download/
 https://www.youtube.com/watch?v=Nw3UohhcPO0&list=PLVz2XdJiJQxwS0BZUHX34ocLTJtRGSQzN
 C:\Program Files\Java\jdk-12.0.2\bin>java -jar C:\Users\shant\Downloads\jenkins.war --enable-future-java
 
+Access jenkins in local : http://localhost:8080/
+admin user : guru/guru
+
 
 
 IV) ECS Setup through AWS Management Console
