@@ -41,6 +41,8 @@ https://github.com/Java-Techie-jt/springboot-aws-sns
 
 VI) Install Jenkins in windows and started
 
+Installed Generic package war from https://www.jenkins.io/download/
+https://www.youtube.com/watch?v=Nw3UohhcPO0&list=PLVz2XdJiJQxwS0BZUHX34ocLTJtRGSQzN
 C:\Program Files\Java\jdk-12.0.2\bin>java -jar C:\Users\shant\Downloads\jenkins.war --enable-future-java
 
 
