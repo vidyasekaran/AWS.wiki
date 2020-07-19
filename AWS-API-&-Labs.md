@@ -46,6 +46,8 @@ VI) Install Jenkins in windows and started - Setup CICD from my git - https://gi
 
 3. Need to do - Building Docker Images using Jenkins step by step https://www.youtube.com/watch?v=mszE-OCI2V4&list=PLVz2XdJiJQxwS0BZUHX34ocLTJtRGSQzN&index=4
 
+https://github.com/Java-Techie-jt/docker-jenkins-integration-sample/
+
 Fist time commit 
 
 git init
