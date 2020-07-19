@@ -1,4 +1,4 @@
-S3
+I)  S3
 
 1.Uploading and Delete files to AWS S3 Bucket using Spring Boot
 
@@ -8,8 +8,7 @@ git : https://github.com/IhorSokolyk/SpringBootS3Bucket
 Local source code : D:\workspace\SpringBootS3Bucket-master
 
 
-RDS MYSQL DB
-
+II) RDS MYSQL DB
 
 Follwed below steps with its code provided set up in local : D:\workspace\spring-boot-jpa setup in D:\workspace\Microservice.  
 
@@ -25,7 +24,15 @@ Used below to deployed microservices which accesses mysql in aws ec2 and hit usi
 https://www.javacodegeeks.com/2019/10/deploy-spring-boot-application-aws-ec2-instance.html
 
 
-ECS Setup through AWS Management Console
+III)  Deploy Dynomobd using AWS ElasticBeanStalk
+
+https://www.youtube.com/watch?v=E0-P978Yqdw
+
+
+
+
+
+IV) ECS Setup through AWS Management Console
 
 Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & Stephane Maarek) - Follow along these sections and you will finally create ECS clusters resource etc using cloudformation. 
 
