@@ -39,6 +39,12 @@ V) AWS SNS - create a sns topic in aws and create email subscribtion - confirm i
 https://www.youtube.com/watch?v=lF7Ba4-8ER4
 https://github.com/Java-Techie-jt/springboot-aws-sns
 
+VI) Install Jenkins in windows and started
+
+C:\Program Files\Java\jdk-12.0.2\bin>java -jar C:\Users\shant\Downloads\jenkins.war --enable-future-java
+
+
+
 IV) ECS Setup through AWS Management Console
 
 Udemy course : AWS ECS & Farget Master Class - Docker on AWS (by Gerd Koenig  & Stephane Maarek) - Follow along these sections and you will finally create ECS clusters resource etc using cloudformation. 
