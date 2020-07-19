@@ -31,7 +31,9 @@ https://www.youtube.com/watch?v=E0-P978Yqdw
 https://github.com/Java-Techie-jt/springboot-dynamodb-example
 
 
-
+IV) AWS SQS Queue creation and send message to queue from springboot app.
+https://www.youtube.com/watch?v=q3zo3YREfJI
+https://github.com/Java-Techie-jt/springboot-aws-sqs
 
 IV) ECS Setup through AWS Management Console
 
