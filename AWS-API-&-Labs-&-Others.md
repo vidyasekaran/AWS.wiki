@@ -142,7 +142,8 @@ We now create VPC - Subnets - Internet Gateway
 OAUTH2 & Spring boot
 https://www.youtube.com/watch?v=D2FuRIL95kk
 
-
+You can login hacker rank using oauth2 - https://www.hackerrank.com/onboarding/username
+Grant authorization to access via git hub.
 
 
 
