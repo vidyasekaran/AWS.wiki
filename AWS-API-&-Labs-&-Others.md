@@ -139,7 +139,8 @@ d. AutoScalingRole - to allow autoscaling to inspect stats and adjust scalable t
 We now create VPC - Subnets - Internet Gateway
 
 
-
+OAUTH2 & Spring boot
+https://www.youtube.com/watch?v=D2FuRIL95kk
 
 
 
