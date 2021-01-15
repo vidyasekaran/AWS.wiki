@@ -8,6 +8,100 @@ git : https://github.com/IhorSokolyk/SpringBootS3Bucket
 Local source code : D:\workspace\SpringBootS3Bucket-master
 
 
+Reference : https://www.baeldung.com/aws-s3-java
+
+
+@GetMapping("/list")
+public void retrieveFile() {
+this.amazonClient.listAndPrintFilesInS3();
+}
+
+ public void listAndPrintFilesInS3()
+    {
+ 
+    	ListObjectsRequest listObjectsRequest = new ListObjectsRequest().withBucketName(bucketName);
+               // .withPrefix("16107");
+
+    	final ObjectListing objectListing = s3client.listObjects(listObjectsRequest);
+
+    	
+    	ArrayList<S3ObjectSummary> s3Objects = (ArrayList<S3ObjectSummary>) objectListing.getObjectSummaries();
+    	
+        for (Iterator iterator = s3Objects.iterator(); iterator.hasNext();) 
+         {
+			S3ObjectSummary s3ObjectSummary = (S3ObjectSummary) iterator.next();
+			System.out.println("Filename :"+s3ObjectSummary.getKey());
+			
+			fetchAndPrint(s3ObjectSummary.getKey());	
+		}
+    }
+    
+    public void fetchAndPrint(String fileName) {
+    	
+    	try (
+
+				final S3Object s3Object = s3client.getObject(bucketName, fileName);
+
+				final InputStreamReader streamReader = new InputStreamReader(s3Object.getObjectContent(),
+						StandardCharsets.UTF_8);
+
+				final BufferedReader reader = new BufferedReader(streamReader)) {
+
+			Collection<String> fileLine = reader.lines().collect(Collectors.toSet());
+
+			for (Iterator iterator = fileLine.iterator(); iterator.hasNext();) 
+{
+				String string = (String) iterator.next();
+
+				System.out.println("Line :" + string);
+
+			}
+
+		} catch (final IOException e) {
+
+		}
+    	
+    }
+
+
+@GetMapping("/retrieve/{fileName}")
+public void retrieveFile(@PathVariable String fileName) {
+    	
+    	 this.amazonClient.retrieveFile(fileName);
+    }
+
+
+public void retrieveFile(String fileName) {
+
+String fileName1 = fileName + ".txt";
+
+try (
+
+final S3Object s3Object = s3client.getObject(bucketName, fileName1);
+
+final InputStreamReader streamReader = new InputStreamReader(s3Object.getObjectContent(),StandardCharsets.UTF_8);
+
+final BufferedReader reader = new BufferedReader(streamReader)) {
+
+Collection<String> fileLine = reader.lines().collect(Collectors.toSet());
+
+for (Iterator iterator = fileLine.iterator(); iterator.hasNext();) {
+
+String string = (String) iterator.next();
+
+System.out.println("Line :" + string);
+
+}
+
+} catch (final IOException e) {
+
+}
+}
+
+
+
+
+
 II) RDS MYSQL DB
 
 Follwed below steps with its code provided set up in local : D:\workspace\spring-boot-jpa setup in D:\workspace\Microservice.  
