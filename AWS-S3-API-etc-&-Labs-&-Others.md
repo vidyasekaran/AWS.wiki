@@ -7,6 +7,31 @@ https://medium.com/oril/uploading-files-to-aws-s3-bucket-using-spring-boot-483fc
 git : https://github.com/IhorSokolyk/SpringBootS3Bucket
 Local source code : D:\workspace\SpringBootS3Bucket-master
 
+application.properties
+
+amazonProperties:
+
+  endpointUrl: https://vidyas-bucket.s3.region.amazonaws.com
+
+  accessKey: 
+
+  secretKey: 
+
+ @Value("${amazonProperties.endpointUrl}")
+ private String endpointUrl;
+
+ @Value("${amazonProperties.bucketName}")
+ private String bucketName;
+
+ @Value("${amazonProperties.accessKey}")
+ private String accessKey;
+
+ @Value("${amazonProperties.secretKey}")
+ private String secretKey;
+
+ @Value("${amazonProperties.region}")
+ private String region;
+
 
 Reference : https://www.baeldung.com/aws-s3-java
 
