@@ -1,3 +1,15 @@
+https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3.html
+
+
+Creating, listing, and deleting Amazon S3 buckets
+
+https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3-buckets.html
+
+Work with Amazon S3 objects
+
+https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3-objects.html
+
+
 I)  S3
 
 1.Uploading and Delete files to AWS S3 Bucket using Spring Boot
