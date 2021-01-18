@@ -1,5 +1,3 @@
-  accessKey: AKIASLXIG3EUQD4TPKXO
-  secretKey: OsbMPK5WT6AaavFCeIs6XukAML1/95f4Eu/4LcXz
 https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3.html
 
 
